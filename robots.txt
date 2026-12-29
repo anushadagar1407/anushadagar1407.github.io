@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://anusha-dagar-portfolio.anusha-dagar-portfolio.workers.dev/sitemap.xml
+Sitemap: https://anushadagar1407.github.io/sitemap.xml
